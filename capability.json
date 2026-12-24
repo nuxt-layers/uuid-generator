@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1",
+  "name": "@nuxt-layers/uuid-generator",
+  "version": "0.1.0",
+  "classification": "technical",
+  "status": "target-contract",
+  "provides": [
+    {
+      "capability": "UUIDGenerator",
+      "contractVersion": "1",
+      "interfaces": [
+        "generate-uuid",
+        "validate-uuid"
+      ]
+    }
+  ],
+  "requires": [
+    {
+      "capability": "ErrorNormalisation",
+      "contractVersion": "1",
+      "optional": false,
+      "purpose": "Canonical schema-1 Catalogue type and semantics (design/type only); no runtime projection dependency or initialisation."
+    }
+  ],
+  "publicExports": [
+    "."
+  ]
+}
